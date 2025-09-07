@@ -1,0 +1,13 @@
+# 忽略数据集文件
+*.h5
+
+# 忽略模型文件
+*.pth
+*.pt
+
+# 忽略Python缓存文件
+__pycache__/
+*.pyc
+*.tar.gz
+
+data/
